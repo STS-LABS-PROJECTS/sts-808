@@ -1,0 +1,1 @@
+{"fs":48000,"seconds":3,"settings":{"sdsd":80,"sdsr":70,"cpsd":60,"dlyfb":60,"dlypp":1,"revsize":70},"transport":{"playing":false,"bpm":128},"events":[{"t":0.02,"on":37,"vel":110},{"t":0.52,"on":46,"vel":110},{"t":1.4,"set":{"dlypp":0,"dlydiv":2,"revdamp":90}},{"t":1.45,"on":37}]}

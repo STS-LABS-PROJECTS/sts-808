@@ -1,0 +1,1451 @@
+[
+ {
+  "name": "g_bdtu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_bdto",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_bddc",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_bdsn",
+  "min": 0,
+  "max": 100,
+  "init": 42,
+  "step": 0.01
+ },
+ {
+  "name": "g_bddr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_bdlv",
+  "min": 0,
+  "max": 100,
+  "init": 80,
+  "step": 0.01
+ },
+ {
+  "name": "g_bdpn",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_bdsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_bdsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_bdmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_bdso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_sdtu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_sdto",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_sddc",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_sdsn",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_sddr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_sdlv",
+  "min": 0,
+  "max": 100,
+  "init": 72,
+  "step": 0.01
+ },
+ {
+  "name": "g_sdpn",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_sdsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_sdsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_sdmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_sdso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_lttu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltto",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltdc",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltsn",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltlv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltpn",
+  "min": -50,
+  "max": 50,
+  "init": -12,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ltmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_ltso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_mttu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtto",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtdc",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtsn",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtlv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtpn",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mtmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_mtso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_httu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_htto",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_htdc",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_htsn",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_htdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_htlv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_htpn",
+  "min": -50,
+  "max": 50,
+  "init": 12,
+  "step": 0.01
+ },
+ {
+  "name": "g_htsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_htsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_htmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_htso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_lctu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcto",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcdc",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcsn",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_lclv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcpn",
+  "min": -50,
+  "max": 50,
+  "init": 14,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_lcmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_lcso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_mctu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcto",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcdc",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcsn",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mclv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcpn",
+  "min": -50,
+  "max": 50,
+  "init": 6,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mcmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_mcso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_hctu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcto",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcdc",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcsn",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_hclv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcpn",
+  "min": -50,
+  "max": 50,
+  "init": -6,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_hcmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_hcso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_rstu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_rsto",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_rsdc",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_rssn",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_rsdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_rslv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_rspn",
+  "min": -50,
+  "max": 50,
+  "init": 8,
+  "step": 0.01
+ },
+ {
+  "name": "g_rssd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_rssr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_rsmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_rsso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cltu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_clto",
+  "min": 0,
+  "max": 100,
+  "init": 20,
+  "step": 0.01
+ },
+ {
+  "name": "g_cldc",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_clsn",
+  "min": 0,
+  "max": 100,
+  "init": 20,
+  "step": 0.01
+ },
+ {
+  "name": "g_cldr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cllv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_clpn",
+  "min": -50,
+  "max": 50,
+  "init": -14,
+  "step": 0.01
+ },
+ {
+  "name": "g_clsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_clsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_clmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_clso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cptu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cpto",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_cpdc",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_cpsn",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_cpdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cplv",
+  "min": 0,
+  "max": 100,
+  "init": 70,
+  "step": 0.01
+ },
+ {
+  "name": "g_cppn",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cpsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cpsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cpmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cpso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_matu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mato",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_madc",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_masn",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_madr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_malv",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_mapn",
+  "min": -50,
+  "max": 50,
+  "init": 18,
+  "step": 0.01
+ },
+ {
+  "name": "g_masd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_masr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_mamu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_maso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cbtu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbto",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbdc",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbsn",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cblv",
+  "min": 0,
+  "max": 100,
+  "init": 62,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbpn",
+  "min": -50,
+  "max": 50,
+  "init": -10,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cbmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cbso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cytu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cyto",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_cydc",
+  "min": 0,
+  "max": 100,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_cysn",
+  "min": 0,
+  "max": 100,
+  "init": 45,
+  "step": 0.01
+ },
+ {
+  "name": "g_cydr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cylv",
+  "min": 0,
+  "max": 100,
+  "init": 62,
+  "step": 0.01
+ },
+ {
+  "name": "g_cypn",
+  "min": -50,
+  "max": 50,
+  "init": 12,
+  "step": 0.01
+ },
+ {
+  "name": "g_cysd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cysr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cymu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cyso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_ohtu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohto",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohdc",
+  "min": 0,
+  "max": 100,
+  "init": 42,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohsn",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohlv",
+  "min": 0,
+  "max": 100,
+  "init": 62,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohpn",
+  "min": -50,
+  "max": 50,
+  "init": -6,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_ohmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_ohso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_chtu",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_chto",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_chdc",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_chsn",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_chdr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_chlv",
+  "min": 0,
+  "max": 100,
+  "init": 66,
+  "step": 0.01
+ },
+ {
+  "name": "g_chpn",
+  "min": -50,
+  "max": 50,
+  "init": -6,
+  "step": 0.01
+ },
+ {
+  "name": "g_chsd",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_chsr",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_chmu",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_chso",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_mtune",
+  "min": -50,
+  "max": 50,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_chkon",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_vsens",
+  "min": 0,
+  "max": 100,
+  "init": 70,
+  "step": 0.01
+ },
+ {
+  "name": "g_age",
+  "min": 0,
+  "max": 100,
+  "init": 25,
+  "step": 0.01
+ },
+ {
+  "name": "g_map",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_dlydiv",
+  "min": 0,
+  "max": 7,
+  "init": 4,
+  "step": 1
+ },
+ {
+  "name": "g_dlyfb",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlytone",
+  "min": 0,
+  "max": 100,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlyret",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_dlypp",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_revsize",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_revdamp",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_revret",
+  "min": 0,
+  "max": 100,
+  "init": 50,
+  "step": 0.01
+ },
+ {
+  "name": "g_drvon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_drv",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_drvtone",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_cmpon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_cmp",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_cmprel",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_lofon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_lofbits",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_lofrate",
+  "min": 0,
+  "max": 100,
+  "init": 30,
+  "step": 0.01
+ },
+ {
+  "name": "g_vol",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_seqon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_seqsync",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_bpm",
+  "min": 40,
+  "max": 220,
+  "init": 120,
+  "step": 0.01
+ },
+ {
+  "name": "g_seqlen",
+  "min": 1,
+  "max": 16,
+  "init": 16,
+  "step": 1
+ },
+ {
+  "name": "g_bars",
+  "min": 0,
+  "max": 2,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_swing",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_accv",
+  "min": 0,
+  "max": 100,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_flam",
+  "min": 5,
+  "max": 60,
+  "init": 22,
+  "step": 0.01
+ }
+]

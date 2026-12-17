@@ -1,0 +1,87 @@
+{
+ "bus.json": {
+  "samples": 288000,
+  "rms": 0.1762859378,
+  "peak": 0.9998113487
+ },
+ "choke.json": {
+  "samples": 144000,
+  "rms": 0.02483508993,
+  "peak": 0.412252747
+ },
+ "delay-tempo.json": {
+  "samples": 240000,
+  "rms": 0.05212468841,
+  "peak": 0.5446194337
+ },
+ "gm-map.json": {
+  "samples": 153600,
+  "rms": 0.09202799093,
+  "peak": 0.6850710754
+ },
+ "knobs-drive.json": {
+  "samples": 230400,
+  "rms": 0.1529696022,
+  "peak": 0.4981068933
+ },
+ "mix-mute-solo.json": {
+  "samples": 230400,
+  "rms": 0.07487614305,
+  "peak": 0.8377438933
+ },
+ "sends.json": {
+  "samples": 288000,
+  "rms": 0.0917960511,
+  "peak": 0.5725090403
+ },
+ "seq-bars.json": {
+  "samples": 768000,
+  "rms": 0.1325354899,
+  "peak": 0.8351030571
+ },
+ "seq-default-pattern.json": {
+  "samples": 240000,
+  "rms": 0.1368180594,
+  "peak": 0.7474801272
+ },
+ "seq-free.json": {
+  "samples": 288000,
+  "rms": 0.1461060012,
+  "peak": 0.8230692263
+ },
+ "seq-host.json": {
+  "samples": 384000,
+  "rms": 0.1505822386,
+  "peak": 0.8683785507
+ },
+ "seq-loop-stop.json": {
+  "samples": 384000,
+  "rms": 0.1375365592,
+  "peak": 0.830461272
+ },
+ "sr44.json": {
+  "samples": 176400,
+  "rms": 0.1401224833,
+  "peak": 0.7598231143
+ },
+ "sr96.json": {
+  "samples": 288000,
+  "rms": 0.08602281589,
+  "peak": 0.626402603
+ },
+ "velocity-age.json": {
+  "samples": 192000,
+  "rms": 0.05571031771,
+  "peak": 0.6081193878
+ },
+ "voices-high.json": {
+  "samples": 307200,
+  "rms": 0.02406902311,
+  "peak": 0.4273693746
+ },
+ "voices-low.json": {
+  "samples": 307200,
+  "rms": 0.09621891841,
+  "peak": 0.4985177377
+ }
+}
